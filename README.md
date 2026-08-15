@@ -1,0 +1,3 @@
+# stockreserve
+
+Inventory reservation component with domain validation, in-memory storage, stable queries, lifecycle policy, export, and batch processing.
